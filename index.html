@@ -1,78 +1,192 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienvenue chez Nhila</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #fff5f7;
-            color: #333;
-            text-align: center;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nhila - Boutique Cosmétique</title>
 
-        header {
-            background: #d96c91;
-            color: white;
-            padding: 35px 15px;
-        }
+<style>
+* {
+  box-sizing: border-box;
+}
 
-        h1 {
-            font-size: 38px;
-        }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf8;
+  color: #493b38;
+}
 
-        main {
-            padding: 50px 20px;
-        }
+header {
+  background: #e8c5c6;
+  text-align: center;
+  padding: 35px 15px;
+}
 
-        .carte {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 550px;
-            margin: auto;
-            box-shadow: 0 3px 12px #00000015;
-        }
+header h1 {
+  font-size: 42px;
+  margin: 0;
+  color: #704b50;
+}
 
-        button {
-            background: #d96c91;
-            color: white;
-            border: none;
-            padding: 14px 25px;
-            border-radius: 25px;
-            cursor: pointer;
-            font-size: 16px;
-        }
+header p {
+  letter-spacing: 2px;
+}
 
-        footer {
-            padding: 20px;
-            background: #f3d4df;
-        }
-    </style>
+nav {
+  background: white;
+  padding: 18px;
+  text-align: center;
+}
+
+nav a {
+  color: #704b50;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
+
+.accueil {
+  text-align: center;
+  padding: 65px 20px;
+  background: #f9e9e6;
+}
+
+.accueil h2 {
+  font-size: 32px;
+}
+
+.accueil p {
+  line-height: 1.8;
+}
+
+button {
+  background: #a76e78;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.produits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.carte {
+  background: white;
+  width: 260px;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px #00000010;
+}
+
+.photo {
+  background: #f5e5e1;
+  padding: 35px 10px;
+  font-size: 55px;
+  border-radius: 12px;
+}
+
+.carte h3 {
+  color: #94616b;
+}
+
+#contact {
+  background: #f9e9e6;
+  line-height: 1.8;
+}
+
+footer {
+  background: #704b50;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Bienvenue chez Nhila 🌸</h1>
-        <p>Un univers créé avec passion</p>
-    </header>
+<header>
+  <h1>Nhila</h1>
+  <p>BEAUTÉ • SOIN • ÉLÉGANCE</p>
+</header>
 
-    <main>
-        <div class="carte">
-            <h2>Bienvenue sur mon site !</h2>
-            <p>Je suis heureuse de vous accueillir
-            dans mon univers.</p>
-            <button onclick="alert('Merci pour votre visite !')">
-                Découvrir
-            </button>
-        </div>
-    </main>
+<nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#produits">Nos produits</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-    <footer>
-        © 2026 Nhila - Tous droits réservés
-    </footer>
+<div class="accueil" id="accueil">
+  <h2>Bienvenue chez Nhila 🌸</h2>
+  <p>
+    Découvrez notre univers de cosmétiques
+    et prenez soin de votre beauté.
+  </p>
+  <a href="#produits">
+    <button>Découvrir nos produits</button>
+  </a>
+</div>
+
+<section id="produits">
+  <h2>Notre collection</h2>
+  <p>Découvrez nos produits de beauté.</p>
+
+  <div class="produits">
+
+    <div class="carte">
+      <div class="photo">🧴</div>
+      <h3>Produit numéro 1</h3>
+      <p>Ajoutez ici la description de votre produit.</p>
+      <p>Prix : à compléter</p>
+      <a href="#contact">
+        <button>Me renseigner</button>
+      </a>
+    </div>
+
+    <div class="carte">
+      <div class="photo">✨</div>
+      <h3>Produit numéro 2</h3>
+      <p>Ajoutez ici la description de votre produit.</p>
+      <p>Prix : à compléter</p>
+      <a href="#contact">
+        <button>Me renseigner</button>
+      </a>
+    </div>
+
+    <div class="carte">
+      <div class="photo">🌷</div>
+      <h3>Produit numéro 3</h3>
+      <p>Ajoutez ici la description de votre produit.</p>
+      <p>Prix : à compléter</p>
+      <a href="#contact">
+        <button>Me renseigner</button>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contactez Nhila</h2>
+  <p>Une question sur nos produits ?</p>
+  <p>Retrouvez ici nos coordonnées et nos réseaux sociaux.</p>
+  <p>Coordonnées à compléter.</p>
+</section>
+
+<footer>
+  <p>© 2026 Nhila - Tous droits réservés</p>
+</footer>
 
 </body>
 </html>
